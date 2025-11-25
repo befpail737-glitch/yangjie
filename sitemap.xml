@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://yangjie.elec-distributor.com/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/about/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/about/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/contact/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/contact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/contact/"/>
+    </url>
+    <!-- Product Categories -->
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/diodes/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/diodes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/diodes/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/bridge-rectifiers/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/bridge-rectifiers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/bridge-rectifiers/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/mosfets/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/mosfets/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/mosfets/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/igbt-modules/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/igbt-modules/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/igbt-modules/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/sic-gan/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/sic-gan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/sic-gan/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/products/protection-devices/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/products/protection-devices/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/products/protection-devices/"/>
+    </url>
+    <!-- Solution Pages -->
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/automotive-obc/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/automotive-obc/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/automotive-obc/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/100w-usb-pd-gan-charger/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/100w-usb-pd-gan-charger/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/100w-usb-pd-gan-charger/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/residential-pv-storage-inverter/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/residential-pv-storage-inverter/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/residential-pv-storage-inverter/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/led-smart-lighting-driver/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/led-smart-lighting-driver/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/led-smart-lighting-driver/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/solutions/industrial-motor-drive-control/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/solutions/industrial-motor-drive-control/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/solutions/industrial-motor-drive-control/"/>
+    </url>
+    <!-- Support Articles -->
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/sic-diode-advantages-in-pv-inverters/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/sic-diode-advantages-in-pv-inverters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/sic-diode-advantages-in-pv-inverters/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/synchronous-rectification-mosfet-selection-guide/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/synchronous-rectification-mosfet-selection-guide/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/synchronous-rectification-mosfet-selection-guide/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/automotive-load-dump-protection-tvs-selection/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/automotive-load-dump-protection-tvs-selection/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/automotive-load-dump-protection-tvs-selection/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/how-to-interpret-thermal-resistance-of-bridge-rectifiers/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/how-to-interpret-thermal-resistance-of-bridge-rectifiers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/how-to-interpret-thermal-resistance-of-bridge-rectifiers/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/support/application-of-igbt-modules-in-industrial-inverters/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/support/application-of-igbt-modules-in-industrial-inverters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/support/application-of-igbt-modules-in-industrial-inverters/"/>
+    </url>
+    <!-- News Articles -->
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/industry-trends/semiconductor-idm-opportunities/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/industry-trends/semiconductor-idm-opportunities/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/industry-trends/semiconductor-idm-opportunities/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/industry-trends/sic-market-trend-analysis/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/industry-trends/sic-market-trend-analysis/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/industry-trends/sic-market-trend-analysis/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/industry-trends/gan-power-device-market-analysis/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/industry-trends/gan-power-device-market-analysis/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/industry-trends/gan-power-device-market-analysis/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/industry-trends/automotive-electrification-impact/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/industry-trends/automotive-electrification-impact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/industry-trends/automotive-electrification-impact/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/industry-trends/solar-inverter-technology-review/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/industry-trends/solar-inverter-technology-review/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/industry-trends/solar-inverter-technology-review/"/>
+    </url>
+    <url>
+        <loc>https://yangjie.elec-distributor.com/news/company-news/aec-q101-certification/</loc>
+        <lastmod>2025-11-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yangjie.elec-distributor.com/zh-CN/news/company-news/aec-q101-certification/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yangjie.elec-distributor.com/news/company-news/aec-q101-certification/"/>
+    </url>
+</urlset>
